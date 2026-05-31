@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <Portal>
+    <CampusName>Main Campus</CampusName>
+    <Dean>Dr. Smith</Dean>
+    <Building>Building A, Floor 3</Building>
+  </Portal>
+</configuration>

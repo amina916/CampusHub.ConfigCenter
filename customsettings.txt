@@ -1,0 +1,4 @@
+Portal:CustomKey
+Custom Value from Text Provider
+Portal:AnotherKey
+Another custom value
